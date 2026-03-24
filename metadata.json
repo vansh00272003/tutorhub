@@ -1,0 +1,5 @@
+{
+  "name": "TutorHub",
+  "description": "A reactive web app for managing a home tuition center with students, grades, and subjects.",
+  "requestFramePermissions": []
+}
